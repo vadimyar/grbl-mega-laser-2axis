@@ -1,0 +1,266 @@
+[
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/CDC.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/CDC.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/CDC.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/CDC.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/HardwareSerial.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/HardwareSerial.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/HardwareSerial0.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial0.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial0.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/HardwareSerial0.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/HardwareSerial1.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial1.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial1.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/HardwareSerial1.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/HardwareSerial2.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial2.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial2.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/HardwareSerial2.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/HardwareSerial3.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial3.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/HardwareSerial3.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/HardwareSerial3.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/IPAddress.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/IPAddress.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/IPAddress.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/IPAddress.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/PluggableUSB.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/PluggableUSB.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/PluggableUSB.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/PluggableUSB.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/Print.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/Print.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/Print.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/Print.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/Stream.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/Stream.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/Stream.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/Stream.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/Tone.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/Tone.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/Tone.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/Tone.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/USBCore.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/USBCore.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/USBCore.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/USBCore.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/WInterrupts.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/WInterrupts.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/WInterrupts.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/WInterrupts.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/WMath.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/WMath.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/WMath.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/WMath.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/WString.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/WString.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/WString.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/WString.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/abi.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/abi.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/abi.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/abi.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/hooks.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/hooks.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/hooks.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/hooks.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/main.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/main.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/main.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/main.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-g++ -o .pio/build/mega2560/FrameworkArduino/new.cpp.o -c -fno-exceptions -fno-threadsafe-statics -fpermissive -std=gnu++11 -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/new.cpp",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/new.cpp",
+        "output": ".pio/build/mega2560/FrameworkArduino/new.cpp.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/wiring.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/wiring.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/wiring_analog.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_analog.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_analog.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/wiring_analog.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/wiring_digital.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_digital.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_digital.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/wiring_digital.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -mmcu=atmega2560 -x assembler-with-cpp -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega -c -o .pio/build/mega2560/FrameworkArduino/wiring_pulse.S.o /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.S",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.S",
+        "output": ".pio/build/mega2560/FrameworkArduino/wiring_pulse.S.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/wiring_pulse.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_pulse.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/wiring_pulse.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/FrameworkArduino/wiring_shift.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega /home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_shift.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "/home/user/.platformio/packages/framework-arduino-avr/cores/arduino/wiring_shift.c",
+        "output": ".pio/build/mega2560/FrameworkArduino/wiring_shift.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/coolant_control.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/coolant_control.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/coolant_control.c",
+        "output": ".pio/build/mega2560/src/coolant_control.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/eeprom.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/eeprom.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/eeprom.c",
+        "output": ".pio/build/mega2560/src/eeprom.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/gcode.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/gcode.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/gcode.c",
+        "output": ".pio/build/mega2560/src/gcode.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/jog.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/jog.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/jog.c",
+        "output": ".pio/build/mega2560/src/jog.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/limits.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/limits.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/limits.c",
+        "output": ".pio/build/mega2560/src/limits.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/main.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/main.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/main.c",
+        "output": ".pio/build/mega2560/src/main.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/motion_control.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/motion_control.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/motion_control.c",
+        "output": ".pio/build/mega2560/src/motion_control.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/nuts_bolts.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/nuts_bolts.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/nuts_bolts.c",
+        "output": ".pio/build/mega2560/src/nuts_bolts.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/planner.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/planner.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/planner.c",
+        "output": ".pio/build/mega2560/src/planner.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/print.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/print.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/print.c",
+        "output": ".pio/build/mega2560/src/print.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/probe.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/probe.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/probe.c",
+        "output": ".pio/build/mega2560/src/probe.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/protocol.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/protocol.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/protocol.c",
+        "output": ".pio/build/mega2560/src/protocol.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/report.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/report.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/report.c",
+        "output": ".pio/build/mega2560/src/report.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/serial.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/serial.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/serial.c",
+        "output": ".pio/build/mega2560/src/serial.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/settings.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/settings.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/settings.c",
+        "output": ".pio/build/mega2560/src/settings.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/sleep.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/sleep.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/sleep.c",
+        "output": ".pio/build/mega2560/src/sleep.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/spindle_control.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/spindle_control.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/spindle_control.c",
+        "output": ".pio/build/mega2560/src/spindle_control.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/stepper.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/stepper.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/stepper.c",
+        "output": ".pio/build/mega2560/src/stepper.c.o"
+    },
+    {
+        "command": "/home/user/.platformio/packages/toolchain-atmelavr/bin/avr-gcc -o .pio/build/mega2560/src/system.c.o -c -std=gnu11 -fno-fat-lto-objects -Os -mmcu=atmega2560 -Os -Wall -ffunction-sections -fdata-sections -flto -DPLATFORMIO=60200 -DARDUINO_AVR_MEGA2560 -DF_CPU=16000000L -DARDUINO_ARCH_AVR -DARDUINO=10808 -Iinclude -Isrc -I/home/user/.platformio/packages/framework-arduino-avr/cores/arduino -I/home/user/.platformio/packages/framework-arduino-avr/variants/mega src/system.c",
+        "directory": "/home/user/\u0414\u043e\u043a\u0443\u043c\u0435\u043d\u0442\u044b/PlatformIO/Projects/grbl-mega-ramps",
+        "file": "src/system.c",
+        "output": ".pio/build/mega2560/src/system.c.o"
+    }
+]
