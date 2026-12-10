@@ -239,31 +239,6 @@ $H        // Обязательный хоминг!
 
 **Have a nice coding and teaching session!** 🚀
 ```
-
----
-
-## 📦 Как опубликовать на GitHub
-
-1. Создай новый репозиторий на GitHub (например, `grbl-mega-laser-2axis`)
-2. В папке проекта выполни:
-```bash
-cd ~/Документы/PlatformIO/Projects/grbl-mega-ramps
-git init
-git add README.md
-git commit -m "Initial commit: custom GRBL-Mega for 2-axis laser"
-git branch -M main
-git remote add origin https://github.com/ТВОЙ_ЛОГИН/grbl-mega-laser-2axis.git
-git push -u origin main
-```
-
----
-
-## 💡 Дополнительные идеи для репозитория
-
-Можешь добавить в будущем:
-- **Папку `scripts/`** — твой bash-скрипт для обработки G-code (ты же его писал для CNC3018!)
-- **Папку `docs/`** — скриншоты настроек MeerK40t
-- **Файл `TROUBLESHOOTING.md`** — частые проблемы и решения
 - **Файл `BACKUP_SETTINGS.txt`** — дамп `$$` рабочей конфигурации
 
 ---
